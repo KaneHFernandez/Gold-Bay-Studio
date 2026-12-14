@@ -1,46 +1,33 @@
-/* Figma: Frame 2 — padding 142 96, gap 24
-   Title: Heading Pro Wide 38/48, centered, uppercase
-   Body:  Aeonik 32/40, centered, 1080 max width */
+/* Work detail text block.
+   Typography comes from the global h1 / p styles in globals.css so it matches
+   the rest of the site. Layout mirrors the Process page hero. */
 .work-detail__text {
-  padding: 48px 96px;
+  width: 100%;
+  padding: 96px;
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 24px;
+  gap: 20px;
   text-align: center;
-  color: #0c0c0c;
+  background-color: var(--surface-default);
 }
 
 .work-detail__title {
   margin: 0;
-  font-family: 'Heading Pro Wide', sans-serif;
-  font-weight: 400;
-  font-size: 38px;
-  line-height: 48px;
-  text-transform: uppercase;
+  max-width: 720px;
+  color: var(--text-heading, #000);
 }
 
 .work-detail__body {
   margin: 0;
-  max-width: 1080px;
-  font-family: 'Aeonik', sans-serif;
-  font-size: 32px;
-  line-height: 40px;
+  max-width: 720px;
+  color: var(--text-paragraph, #555);
 }
 
-
-/* matches the blank line between paragraphs in Figma */
-.work-detail__body + .work-detail__body { margin-top: 16px; }
-
-@media (max-width: 1024px) {
-  .work-detail__text { padding: 36px 36px; }
-  .work-detail__title { font-size: 32px; line-height: 40px; }
-  .work-detail__body { font-size: 24px; line-height: 32px; }
+@media (max-width: 768px) {
+  .work-detail__text { padding: 64px 24px; }
 }
 
-@media (max-width: 640px) {
-  .work-detail__text { padding: 24px 24px; gap: 16px; }
-  .work-detail__title { font-size: 26px; line-height: 32px; }
-  .work-detail__body { font-size: 18px; line-height: 26px; }
-  .work-detail__body + .work-detail__body { margin-top: 8px; }
+@media (max-width: 480px) {
+  .work-detail__text { padding: 48px 12px; }
 }
