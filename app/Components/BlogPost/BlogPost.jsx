@@ -34,7 +34,7 @@ export default function BlogPost({ post, className = '' }) {
           <p className="eyebrow">{post.eyebrow}</p>
         )}
         {post.date && (
-          <p className="blog-post__date">
+          <p className="text-small blog-post__date">
             {new Date(post.date).toLocaleDateString('en-US', {
               month: 'long',
               day: 'numeric',
@@ -44,7 +44,7 @@ export default function BlogPost({ post, className = '' }) {
         )}
         <h1 className="blog-post__title">{post.title}</h1>
         {post.excerpt && (
-          <p className="blog-post__excerpt">{post.excerpt}</p>
+          <p className="text-lead blog-post__excerpt">{post.excerpt}</p>
         )}
       </header>
 
@@ -87,7 +87,7 @@ export default function BlogPost({ post, className = '' }) {
                   ratio={block.ratio || '16:9'}
                 />
                 {block.caption && (
-                  <figcaption className="blog-post__block-caption">
+                  <figcaption className="text-small blog-post__block-caption">
                     {block.caption}
                   </figcaption>
                 )}

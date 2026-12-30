@@ -52,7 +52,7 @@
   font-size: 24px;
   line-height: 1.2;
   color: #ffffff; */
-  color: #ffffff;
+  color: var(--text-on-image);
   margin: 0;
   flex-shrink: 0;
   transition: margin 0.35s ease;
@@ -72,7 +72,7 @@
   color: rgba(255, 255, 255, 0.9); */
   margin: 0;
   max-width: 392px;
-  color: #ffffff;
+  color: var(--text-on-image);
   /* collapsed */
   max-height: 0;
   overflow: hidden;
@@ -82,8 +82,8 @@
 
 
 .text-image-block:hover .text-image-block__paragraph {
-  max-height: 120px;
-  opacity: 0.8;
+  max-height: 280px;   /* room for 18px body without clipping */
+  opacity: 0.85;
 }
 
 /* ------ CTA — collapsed to zero height, fades in on hover ------ */
@@ -102,5 +102,5 @@
 /* Force link button white over the dark overlay */
 .text-image-block__cta .btn--link,
 .text-image-block__cta .btn--link:hover {
-  color: #ffffff;
+  color: var(--text-on-image);
 }

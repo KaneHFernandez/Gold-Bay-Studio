@@ -31,9 +31,9 @@
 //     slug: 'how-mclaren-created-the-perfect-drivers-car',
 //     date: '2026-06-30',
 //     eyebrow: '30/06/2026 in Car Stories',
-//     title: 'How McLaren Created the Perfect Driver\'s Car',
+//     title: 'How McLaren Created the Perfect Driver’s Car',
 //     // excerpt:
-//     //   'The McLaren F1 was built around one idea: the driver comes first. Here\'s how a small team turned that into the best car of the 20th century.',
+//     //   'The McLaren F1 was built around one idea: the driver comes first. Here’s how a small team turned that into the best car of the 20th century.',
 //     coverImage: '/Mclaren-F1-blog/Mcalren F1 front-single.jpg',
 //     coverImageAlt: 'McLaren F1 front view',
 //     content: [
@@ -47,7 +47,7 @@
 //       },
 //       {
 //         type: 'paragraph',
-//         text: 'The F1 started with one man\'s vision. Gordon Murray wanted a car that was perfect on engineering and perfect as a driver\'s car. That is why the driver sits in the middle, with two passenger seats set slightly back on either side. It puts you at the heart of the car, the way a single-seater race car does.',
+//         text: 'The F1 started with one man’s vision. Gordon Murray wanted a car that was perfect on engineering and perfect as a driver’s car. That is why the driver sits in the middle, with two passenger seats set slightly back on either side. It puts you at the heart of the car, the way a single-seater race car does.',
 //       },
 //       {
 //         type: 'image',
@@ -60,7 +60,7 @@
 //       },
 //       {
 //         type: 'paragraph',
-//         text: 'Murray believed anything you put between the tires and the driver\'s hands and feet takes something away from the experience. So the F1 has no power steering, no brake assist, no traction control, and no semi-automatic gearbox. They considered all of it and turned it down.',
+//         text: 'Murray believed anything you put between the tires and the driver’s hands and feet takes something away from the experience. So the F1 has no power steering, no brake assist, no traction control, and no semi-automatic gearbox. They considered all of it and turned it down.',
 //       },
 //       {
 //         type: 'heading',
@@ -139,7 +139,7 @@
 //       },
 //       {
 //         type: 'paragraph',
-//         text: 'The modern De Tomaso exists because of Norman Choi, a Hong Kong businessman who acquired the marque in 2014. He is a serial supercar owner, and a lot of the P72\'s stubbornness comes from him. He describes the car as a moving theater. He is the reason there are no paddle shifters. He even specified the supercharger pulley to whine as little as possible, because he wanted a blown engine that still sounds naturally aspirated.',
+//         text: 'The modern De Tomaso exists because of Norman Choi, a Hong Kong businessman who acquired the marque in 2014. He is a serial supercar owner, and a lot of the P72’s stubbornness comes from him. He describes the car as a moving theater. He is the reason there are no paddle shifters. He even specified the supercharger pulley to whine as little as possible, because he wanted a blown engine that still sounds naturally aspirated.',
 //       },
 //       {
 //         type: 'image',
@@ -156,7 +156,7 @@
 //       },
 //       {
 //         type: 'heading',
-//         text: 'The Engine, and Why It Is "Only" 700 Horsepower',
+//         text: 'The Engine, and Why It Is “Only” 700 Horsepower',
 //       },
 //       {
 //         type: 'paragraph',
@@ -173,11 +173,11 @@
 //       },
 //       {
 //         type: 'paragraph',
-//         text: 'The P72 is assembled in Affalterbach, Germany, by HWA. HWA was founded by Hans Werner Aufrecht, the "A" in AMG, and it works out of the same small town where AMG grew up. So the final recipe is unusual. The heritage is Italian and Argentine. The power is American. The design came from a team trained in Britain. The engineering and the build are German. Only 72 will be made.',
+//         text: 'The P72 is assembled in Affalterbach, Germany, by HWA. HWA was founded by Hans Werner Aufrecht, the “A” in AMG, and it works out of the same small town where AMG grew up. So the final recipe is unusual. The heritage is Italian and Argentine. The power is American. The design came from a team trained in Britain. The engineering and the build are German. Only 72 will be made.',
 //       },
 //       {
 //         type: 'quote',
-//         text: '"Sometimes it is nice to be on the fast lane, but sometimes it is also very nice to be on the slow one just to enjoy the moment." - Norman Choi',
+//         text: '“Sometimes it is nice to be on the fast lane, but sometimes it is also very nice to be on the slow one just to enjoy the moment.” — Norman Choi',
 //       },
 //     ],
 //   },
@@ -187,7 +187,7 @@
 //     eyebrow: '09/07/2026 in Car Stories',
 //     title: 'The Ultimate Ferrari',
 //     // excerpt:
-//     //   'LaFerrari means "the Ferrari." It was the first flagship Ferrari designed inside its own studio, and the first with an F1 style hybrid. Here is the story.',
+//     //   'LaFerrari means “the Ferrari.” It was the first flagship Ferrari designed inside its own studio, and the first with an F1 style hybrid. Here is the story.',
 //     coverImage: '/LaFerrari-blog/Ferrari LaFerrari side-front.jpg',
 //     coverImageAlt: 'Red Ferrari LaFerrari, front three-quarter in the mountains',
 //     content: [
@@ -201,7 +201,7 @@
 //       },
 //       {
 //         type: 'paragraph',
-//         text: 'LaFerrari means "the Ferrari." Not a code like F40 or a number like 288. Ferrari looked at this car and called it the definitive one. For more than sixty years, Ferrari road cars were styled by Pininfarina. The LaFerrari broke that. Ferrari ran a design contest between Pininfarina and its own studio, the Centro Stile, led by Flavio Manzoni, and management picked the Ferrari team\'s design. So the most important modern Ferrari was also the first flagship the company designed on its own.',
+//         text: 'LaFerrari means “the Ferrari.” Not a code like F40 or a number like 288. Ferrari looked at this car and called it the definitive one. For more than sixty years, Ferrari road cars were styled by Pininfarina. The LaFerrari broke that. Ferrari ran a design contest between Pininfarina and its own studio, the Centro Stile, led by Flavio Manzoni, and management picked the Ferrari team’s design. So the most important modern Ferrari was also the first flagship the company designed on its own.',
 //       },
 //       {
 //         type: 'image',
@@ -326,12 +326,12 @@ export const posts = [
     date: '2026-06-30',
     updated: '2026-06-30',
     eyebrow: '30/06/2026 in Car Stories',
-    title: 'How McLaren Created the Perfect Driver\'s Car',
-    metaTitle: 'McLaren F1: How One Team Built the Perfect Driver\'s Car',
+    title: 'How McLaren Created the Perfect Driver’s Car',
+    metaTitle: 'McLaren F1: How One Team Built the Perfect Driver’s Car',
     metaDescription: 'The McLaren F1 put the driver in the middle, ran a BMW V12, and hit 240 mph. Here is how a small team built the best car of the 20th century.',
     focusKeyword: 'McLaren F1',
     // excerpt:
-    //   'The McLaren F1 was built around one idea: the driver comes first. Here\'s how a small team turned that into the best car of the 20th century.',
+    //   'The McLaren F1 was built around one idea: the driver comes first. Here’s how a small team turned that into the best car of the 20th century.',
     coverImage: '/Mclaren-F1-blog/Mcalren F1 front-single.jpg',
     coverImageAlt: 'McLaren F1 front view, silver, parked',
     content: [
@@ -345,7 +345,7 @@ export const posts = [
       },
       {
         type: 'paragraph',
-        text: 'The F1 started with one man\'s vision. Gordon Murray wanted a car that was perfect on engineering and perfect as a driver\'s car. That is why the driver sits in the middle, with two passenger seats set slightly back on either side. It puts you at the heart of the car, the way a single seat race car does.',
+        text: 'The F1 started with one man’s vision. Gordon Murray wanted a car that was perfect on engineering and perfect as a driver’s car. That is why the driver sits in the middle, with two passenger seats set slightly back on either side. It puts you at the heart of the car, the way a single seat race car does.',
       },
       {
         type: 'image',
@@ -358,7 +358,7 @@ export const posts = [
       },
       {
         type: 'paragraph',
-        text: 'Murray believed anything you put between the tires and the driver\'s hands and feet takes something away from the experience. So the F1 has no power steering, no brake assist, no traction control, and no semi automatic gearbox. They considered all of it and turned it down.',
+        text: 'Murray believed anything you put between the tires and the driver’s hands and feet takes something away from the experience. So the F1 has no power steering, no brake assist, no traction control, and no semi automatic gearbox. They considered all of it and turned it down.',
       },
       {
         type: 'heading',
@@ -447,7 +447,7 @@ export const posts = [
       },
       {
         type: 'paragraph',
-        text: 'The modern De Tomaso exists because of Norman Choi, a Hong Kong businessman who acquired the marque in 2014. He is a serial supercar owner, and a lot of the P72\'s stubbornness comes from him. He describes the car as a moving theater. He is the reason there are no paddle shifters. He even specified the supercharger pulley to whine as little as possible, because he wanted a blown engine that still sounds naturally aspirated.',
+        text: 'The modern De Tomaso exists because of Norman Choi, a Hong Kong businessman who acquired the marque in 2014. He is a serial supercar owner, and a lot of the P72’s stubbornness comes from him. He describes the car as a moving theater. He is the reason there are no paddle shifters. He even specified the supercharger pulley to whine as little as possible, because he wanted a blown engine that still sounds naturally aspirated.',
       },
       {
         type: 'image',
@@ -464,7 +464,7 @@ export const posts = [
       },
       {
         type: 'heading',
-        text: 'The De Tomaso P72 Engine, and Why It Is "Only" 700 Horsepower',
+        text: 'The De Tomaso P72 Engine, and Why It Is “Only” 700 Horsepower',
       },
       {
         type: 'paragraph',
@@ -481,11 +481,11 @@ export const posts = [
       },
       {
         type: 'paragraph',
-        text: 'The P72 is assembled in Affalterbach, Germany, by HWA. HWA was founded by Hans Werner Aufrecht, the "A" in AMG, and it works out of the same small town where AMG grew up. So the final recipe is unusual. The heritage is Italian and Argentine. The power is American. The design came from a team trained in Britain. The engineering and the build are German. Only 72 will be made.',
+        text: 'The P72 is assembled in Affalterbach, Germany, by HWA. HWA was founded by Hans Werner Aufrecht, the “A” in AMG, and it works out of the same small town where AMG grew up. So the final recipe is unusual. The heritage is Italian and Argentine. The power is American. The design came from a team trained in Britain. The engineering and the build are German. Only 72 will be made.',
       },
       {
         type: 'quote',
-        text: '"Sometimes it is nice to be on the fast lane, but sometimes it is also very nice to be on the slow one just to enjoy the moment." - Norman Choi',
+        text: '“Sometimes it is nice to be on the fast lane, but sometimes it is also very nice to be on the slow one just to enjoy the moment.” — Norman Choi',
       },
     ],
     faq: [
@@ -505,7 +505,7 @@ export const posts = [
     metaDescription: 'Ferrari LaFerrari means the Ferrari. The first flagship designed in house, with an F1 style hybrid and a 6.3 liter V12. Here is the full story.',
     focusKeyword: 'Ferrari LaFerrari',
     // excerpt:
-    //   'LaFerrari means "the Ferrari." It was the first flagship Ferrari designed inside its own studio, and the first with an F1 style hybrid. Here is the story.',
+    //   'LaFerrari means “the Ferrari.” It was the first flagship Ferrari designed inside its own studio, and the first with an F1 style hybrid. Here is the story.',
     coverImage: '/LaFerrari-blog/Ferrari LaFerrari side-front.jpg',
     coverImageAlt: 'Red Ferrari LaFerrari, front three-quarter in the mountains',
     content: [
@@ -519,7 +519,7 @@ export const posts = [
       },
       {
         type: 'paragraph',
-        text: 'LaFerrari means "the Ferrari." Not a code like F40 or a number like 288. Ferrari looked at this car and called it the definitive one. For more than sixty years, Ferrari road cars were styled by Pininfarina. The LaFerrari broke that. Ferrari ran a design contest between Pininfarina and its own studio, the Centro Stile, led by Flavio Manzoni, and management picked the Ferrari team\'s design. So the most important modern Ferrari was also the first flagship the company designed on its own.',
+        text: 'LaFerrari means “the Ferrari.” Not a code like F40 or a number like 288. Ferrari looked at this car and called it the definitive one. For more than sixty years, Ferrari road cars were styled by Pininfarina. The LaFerrari broke that. Ferrari ran a design contest between Pininfarina and its own studio, the Centro Stile, led by Flavio Manzoni, and management picked the Ferrari team’s design. So the most important modern Ferrari was also the first flagship the company designed on its own.',
       },
       {
         type: 'image',
@@ -666,7 +666,7 @@ export const posts = [
   coverImageAlt: 'Pink Lamborghini Huracán on track, side profile in motion',
   content: [
     { type: 'paragraph', text: 'The Lamborghini Huracán had a hard job from the start. It replaced the Gallardo, the best selling car Lamborghini had ever made, and it had to do that without losing the drama that makes a Lamborghini a Lamborghini. It managed both. Over a ten year run it became the most produced Lamborghini in history, and when it went out of production in 2024 it took the naturally aspirated V10 with it. There will not be another one like it.' },
-    { type: 'heading', text: 'Filling the Gallardo\'s shoes' },
+    { type: 'heading', text: 'Filling the Gallardo’s shoes' },
     { type: 'paragraph', text: 'The Gallardo was the car that saved Lamborghini. It was the first model built under Audi ownership, it was reliable in a way old Lamborghinis were not, and it sold in numbers the company had never seen. When it came time to replace it in 2014, the pressure was obvious. The Huracán had to be faster and more modern without feeling watered down. It worked. Buyers who would never have risked an old Italian supercar walked into a dealership and drove out in a Huracán, confident it would start every morning.' },
     { type: 'heading', text: 'Where the name comes from' },
     { type: 'paragraph', text: 'Lamborghini names its cars after fighting bulls. Huracán was a bull known for its courage that fought in 1879. The word also means hurricane in Spanish, which suits the car fine, but the bull came first. It is the same tradition that gave us the Miura, the Diablo, and the Aventador.' },
@@ -674,15 +674,15 @@ export const posts = [
     { type: 'paragraph', text: 'At the center of the car is a 5.2 liter naturally aspirated V10. No turbos. No hybrid assistance for most of its life. Just ten cylinders that pull hard all the way to 8,500 rpm and make a noise turbocharged rivals cannot match. In the launch LP 610-4 it produced 602 horsepower and 413 lb ft of torque, enough for a 0 to 62 mph time of around 3.2 seconds and a top speed of 202 mph. As the industry moved to turbos and batteries, this high revving V10 became the thing people wanted most.' },
     { type: 'image', src: '/Huracan-blog/Lamborghini Hurican rear-driving.jpg', alt: 'Pink Lamborghini Huracán cornering on a race track' },
     { type: 'heading', text: 'Audi underneath' },
-    { type: 'paragraph', text: 'Here is the part that surprises people. The Huracán is closely related to the Audi R8. The two cars share a platform and the same basic V10, and the Huracán\'s chassis is actually built by Audi in Neckarsulm, Germany, before it travels to Sant\'Agata Bolognese in Italy for final assembly. That German engineering is why the car is so usable. The seven speed dual clutch gearbox is the same unit Audi uses in the R8, smooth enough to sit in traffic and sharp enough to bang through gears on a track.' },
+    { type: 'paragraph', text: 'Here is the part that surprises people. The Huracán is closely related to the Audi R8. The two cars share a platform and the same basic V10, and the Huracán’s chassis is actually built by Audi in Neckarsulm, Germany, before it travels to Sant’Agata Bolognese in Italy for final assembly. That German engineering is why the car is so usable. The seven speed dual clutch gearbox is the same unit Audi uses in the R8, smooth enough to sit in traffic and sharp enough to bang through gears on a track.' },
     { type: 'heading', text: 'How it drives' },
     { type: 'paragraph', text: 'The car has three main modes, chosen with a switch on the steering wheel. Strada is the calm daily setting. Sport loosens things up and lets the tail move around. Corsa is the sharpest track mode. A system called ANIMA manages the engine, gearbox, all wheel drive, suspension, and stability control to match whichever mode you pick. The suspension uses magnetic dampers that change firmness almost instantly, so the car rides well on a bad road and still turns into a weapon when you want it to.' },
     { type: 'heading', text: 'The variants that matter' },
-    { type: 'paragraph', text: 'Lamborghini built a long list of Huracán versions. The LP 580-2 sent less power to the rear wheels only and became the purist\'s choice. The Performante turned everything up, made 631 horsepower, added the ALA active aero system, and lapped the Nürburgring in 6 minutes 52 seconds. The EVO took that engine and added rear wheel steering. The STO was the road legal version of Lamborghini\'s GT3 race car. The Tecnica split the difference for daily use.' },
+    { type: 'paragraph', text: 'Lamborghini built a long list of Huracán versions. The LP 580-2 sent less power to the rear wheels only and became the purist’s choice. The Performante turned everything up, made 631 horsepower, added the ALA active aero system, and lapped the Nürburgring in 6 minutes 52 seconds. The EVO took that engine and added rear wheel steering. The STO was the road legal version of Lamborghini’s GT3 race car. The Tecnica split the difference for daily use.' },
     { type: 'heading', text: 'The one that went off road' },
     { type: 'paragraph', text: 'The strangest Huracán is the Sterrato. In 2023 Lamborghini took its low slung supercar, raised the suspension, widened the track, bolted on skid plates and all terrain tires, and added a Rally mode. It is a V10 supercar built to slide across gravel. Only 1,499 were made, and it was the last non hybrid model Lamborghini launched.' },
     { type: 'heading', text: 'Why the Lamborghini Huracán matters' },
-    { type: 'paragraph', text: 'The Huracán is the car that proved the Gallardo was not a fluke. It became the best selling Lamborghini ever made and brought a whole new group of buyers to the brand, without losing the noise and drama people expect from Sant\'Agata. Its replacement, the Temerario, uses a twin turbo V8 with hybrid power. That is the future, and it will be quick. But it will not sound like a naturally aspirated V10 screaming to 8,500 rpm, because almost nothing will again.' },
+    { type: 'paragraph', text: 'The Huracán is the car that proved the Gallardo was not a fluke. It became the best selling Lamborghini ever made and brought a whole new group of buyers to the brand, without losing the noise and drama people expect from Sant’Agata. Its replacement, the Temerario, uses a twin turbo V8 with hybrid power. That is the future, and it will be quick. But it will not sound like a naturally aspirated V10 screaming to 8,500 rpm, because almost nothing will again.' },
   ],
   faq: [
     { q: 'What engine does the Lamborghini Huracán have?', a: 'A 5.2 liter naturally aspirated V10, making 602 horsepower in the launch LP 610-4 and up to 631 in the Performante, EVO, and STO.' },
@@ -736,9 +736,9 @@ export const posts = [
 
     { type: 'image', src: '/Zonda-Revolucion-blog/Track-Only Pagani Zonda Revolución front-close.jpg', alt: 'Pagani Zonda Revolución front view among other Paganis in a Modena square' },
 
-    { type: 'heading', text: 'Formula 1 in a road car company\'s workshop' },
+    { type: 'heading', text: 'Formula 1 in a road car company’s workshop' },
 
-    { type: 'paragraph', text: 'The Revolución borrowed heavily from racing. The rear wing carries a DRS, a drag reduction system like the one on a Formula 1 car. The driver can work it manually with a button on the wheel, or hold that button and let the car manage the wing on its own. It opens for less drag on the straights and closes for more grip in the corners. The brakes are Brembo CCMR carbon ceramic discs derived from Formula 1, 15 percent lighter than the Zonda R\'s, and the Bosch traction control offers 12 settings.' },
+    { type: 'paragraph', text: 'The Revolución borrowed heavily from racing. The rear wing carries a DRS, a drag reduction system like the one on a Formula 1 car. The driver can work it manually with a button on the wheel, or hold that button and let the car manage the wing on its own. It opens for less drag on the straights and closes for more grip in the corners. The brakes are Brembo CCMR carbon ceramic discs derived from Formula 1, 15 percent lighter than the Zonda R’s, and the Bosch traction control offers 12 settings.' },
 
     { type: 'heading', text: 'Track only, with one exception' },
 
@@ -750,7 +750,7 @@ export const posts = [
 
     { type: 'heading', text: 'Why the Zonda Revolución matters' },
 
-    { type: 'paragraph', text: 'The Revolución is the Zonda taken to its absolute limit. It is the last chapter of a car that started as one man\'s dream in 1999 and ended as an 800 PS track weapon with Formula 1 technology. Pagani could have let the Zonda fade out quietly. Instead it built the hardest, fastest, most extreme version of all and used it to say goodbye.' },
+    { type: 'paragraph', text: 'The Revolución is the Zonda taken to its absolute limit. It is the last chapter of a car that started as one man’s dream in 1999 and ended as an 800 PS track weapon with Formula 1 technology. Pagani could have let the Zonda fade out quietly. Instead it built the hardest, fastest, most extreme version of all and used it to say goodbye.' },
 
   ],
 
@@ -782,7 +782,7 @@ export const posts = [
   coverImage: '/Mclaren-F1-GTR-blog/Mclaren F1 Gtr Multi Color front.jpg',
   coverImageAlt: 'McLaren F1 GTR in Gulf livery, front view against a dark background',
   content: [
-    { type: 'paragraph', text: 'The McLaren F1 GTR was never supposed to exist. Gordon Murray built the F1 as the ultimate road car and had no interest in racing it. Ron Dennis publicly said it would not happen. Then customers started asking, McLaren gave in, and eight months later a lightly modified road car beat purpose built prototypes to win the 24 Hours of Le Mans outright. It is one of the great upsets in motorsport, and it happened on the first try.' },
+    { type: 'paragraph', text: 'The McLaren F1 GTR was never supposed to exist. Gordon Murray built the F1 as the ultimate road car and had no interest in racing it. Ron Dennis publicly said it would not happen. Then customers started asking, McLaren gave in, and eight months later a lightly modified road car beat purpose built prototypes to win the 24 Hours of Le Mans outright. It is one of the great upsets in motorsport, and it happened on the first try.' },
     { type: 'heading', text: 'The customers who forced it' },
     { type: 'paragraph', text: 'The F1 was designed to be the best road car in the world. Murray did not want it turned into a race car. But the BPR Global GT Series started up in 1994, and teams wanted something faster for the top GT1 class. Two F1 owners, racing driver Ray Bellm and German banker Thomas Bscher, pushed McLaren to build a competition version. McLaren said no at first, so Bellm went straight to Ron Dennis, an old friend. That worked. With only a few months before the season, McLaren agreed to build a small run of racing chassis.' },
     { type: 'heading', text: 'How little they had to change' },
@@ -790,7 +790,7 @@ export const posts = [
     { type: 'image', src: '/Mclaren-F1-GTR-blog/Mclaren F1 Gtr Multi Color far-side-ocean.jpg', alt: 'McLaren F1 GTR in Gulf livery on a lake ferry beside a road going McLaren F1' },
     { type: 'heading', text: 'How the McLaren F1 GTR won Le Mans in 1995' },
     { type: 'paragraph', text: 'Nobody expected a road car to win. The prototypes in the top class were purpose built machines with no relation to anything on the street. Then it rained for sixteen of the twenty four hours. The prototypes hit trouble. The McLarens did not. JJ Lehto drove the middle of the night in conditions that terrified most of the field, posting lap times up to twenty seconds faster than his rivals. He shared the winning car with Yannick Dalmas and Masanori Sekiya, running as Kokusai Kaihatsu Racing under the Ueno Clinic banner, prepared by a team new to Le Mans called Lanzante Motorsport.' },
-    { type: 'paragraph', text: 'Chassis 01R took the overall win. Of the seven F1 GTRs that started, five finished, taking first, third, fourth, fifth, and thirteenth. McLaren won Le Mans on its first attempt as a manufacturer. It was also a first Le Mans win for a Finnish driver, for a Japanese driver, and for BMW power. To mark the result, McLaren built five special F1 LM road cars, one for each finisher.' },
+    { type: 'paragraph', text: 'Chassis 01R took the overall win. Of the seven F1 GTRs that started, five finished, taking first, third, fourth, fifth, and thirteenth. McLaren won Le Mans on its first attempt as a manufacturer. It was also a first Le Mans win for a Finnish driver, for a Japanese driver, and for BMW power. To mark the result, McLaren built five special F1 LM road cars, one for each finisher.' },
     { type: 'image', src: '/Mclaren-F1-GTR-blog/Mclaren F1 Gtr side.jpg', alt: 'Black McLaren F1 GTR Longtail side profile showing the extended tail and rear wing' },
     { type: 'heading', text: 'The Longtail' },
     { type: 'paragraph', text: 'By 1997 the landscape had changed. Porsche showed up with the 911 GT1, a race car reverse engineered into a road car. Mercedes came with the CLK GTR. These were not modified road cars. They were prototypes wearing just enough disguise to qualify. McLaren answered with the 1997 car, known as the Longtail. The nose and tail were stretched dramatically for downforce, the tail running a full meter past the rear axle, which was the maximum the rules allowed. A roof snorkel fed the engine. The gearbox became an X-trac six speed sequential unit.' },
@@ -802,11 +802,11 @@ export const posts = [
     { type: 'paragraph', text: 'The GTR has become one of the most valuable racing cars in the world. Around sixteen were later converted for road use, which makes them the lightest and rawest F1s anyone can drive on the street. Chassis 11R, the papaya car that Mercedes borrowed to help develop the CLK GTR, reportedly traded for 30 million euros. Chassis 10R, owned by Pink Floyd drummer Nick Mason since 1999, is heading to auction with a stated value above 35 million dollars.' },
     { type: 'heading', text: 'Why the McLaren F1 GTR matters' },
     { type: 'paragraph', text: 'The F1 GTR won Le Mans because the road car underneath it was engineered properly in the first place. It did not need a purpose built race chassis, because Murray had already built something close to one and put a license plate on it. That is the whole point. A team of people who refused to compromise made a road car so good that a mildly reworked version beat cars designed to do nothing else.' },
-    { type: 'quote', text: '"Winning Le Mans is more difficult than winning an F1 championship. It\'s a whole season\'s worth of races without stopping." - Gordon Murray' },
+    { type: 'quote', text: '“Winning Le Mans is more difficult than winning an F1 championship. It’s a whole season’s worth of races without stopping.” — Gordon Murray' },
   ],
   faq: [
     { q: 'How many McLaren F1 GTRs were built?', a: '28 in total. Nine to 1995 spec, nine to 1996 spec, and ten of the 1997 Longtail.' },
-    { q: 'Did the McLaren F1 GTR win Le Mans?', a: 'Yes. Chassis 01R won the 1995 24 Hours of Le Mans outright on McLaren\'s first attempt, beating purpose built prototypes.' },
+    { q: 'Did the McLaren F1 GTR win Le Mans?', a: 'Yes. Chassis 01R won the 1995 24 Hours of Le Mans outright on McLaren’s first attempt, beating purpose built prototypes.' },
     { q: 'How much power does the McLaren F1 GTR have?', a: 'Around 600 PS from its BMW V12, which is actually less than the road car because racing rules required an air restrictor.' },
     { q: 'What is a McLaren F1 GTR worth?', a: 'Tens of millions. One chassis reportedly traded for 30 million euros, and another is heading to auction valued above 35 million dollars.' },
   ],
@@ -830,7 +830,7 @@ export const posts = [
     { type: 'paragraph', text: 'Codalunga is Italian for long tail. The name points straight at the cars that inspired it, the streamlined Le Mans prototypes of the 1960s that stretched their bodywork far past the rear wheels to cut through the air. Horacio Pagani has said his favorite car is the Porsche 917, and you can feel that here. The Codalunga is a modern read on that era, not a copy of it.' },
     { type: 'image', src: '/Huayra-Codalunga-blog/Pagani Huayra Codalunga left-side.jpg', alt: 'Silver Pagani Huayra Codalunga side profile between two other Paganis in Modena' },
     { type: 'heading', text: 'The idea: taking away, not adding' },
-    { type: 'paragraph', text: 'Most hypercars fight to add more. More wings, more vents, more carbon on display. The Codalunga went the other way. Pagani describes the whole project as taking away rather than adding, and that is the hard part. It is easy to pile on features. It is much harder to remove them and end up with something that still works and still moves you. The car was built by Pagani Grandi Complicazioni, the small special projects division that handles the company\'s most personal commissions.' },
+    { type: 'paragraph', text: 'Most hypercars fight to add more. More wings, more vents, more carbon on display. The Codalunga went the other way. Pagani describes the whole project as taking away rather than adding, and that is the hard part. It is easy to pile on features. It is much harder to remove them and end up with something that still works and still moves you. The car was built by Pagani Grandi Complicazioni, the small special projects division that handles the company’s most personal commissions.' },
     { type: 'heading', text: 'The long tail and the exposed exhaust' },
     { type: 'paragraph', text: 'The heart of the design is the rear. The engine cover runs about 360mm longer than a standard Huayra, and it tapers to a soft point before it lifts slightly at the very end. There is no rear grille. That choice lets Pagani leave the exhaust fully exposed, four titanium pipes arranged in a tight square, with the tail lights sitting around them. The whole exhaust system weighs under ten pounds. The result reads as one continuous shape, as if the car was always meant to be this way.' },
     { type: 'heading', text: 'What engine the Huayra Codalunga uses' },
@@ -867,7 +867,7 @@ export const posts = [
   coverImageAlt: 'Maserati MC12 GT1 in blue and white race livery, front view',
   content: [
     { type: 'paragraph', text: 'The Maserati MC12 GT1 is one of the rare supercars where the road car is the footnote. Maserati did not build a hypercar and then decide to take it racing. It built a GT1 car first, then produced 50 road versions because the rulebook said it had to. Almost everything odd about the MC12 makes sense once you know which way around it happened.' },
-    { type: 'paragraph', text: 'Between 2004 and 2010 the MC12 GT1 entered 94 races and won 40 of them. Six teams\' championships. Six drivers\' championships. Two manufacturers\' cups. For most of that stretch it was simply the car everyone else in GT1 was trying to beat.' },
+    { type: 'paragraph', text: 'Between 2004 and 2010 the MC12 GT1 entered 94 races and won 40 of them. Six teams’ championships. Six drivers’ championships. Two manufacturers’ cups. For most of that stretch it was simply the car everyone else in GT1 was trying to beat.' },
     { type: 'heading', text: 'Why Maserati built the MC12' },
     { type: 'paragraph', text: 'Maserati had not won an international championship since 1967, when Pedro Rodriguez took the South African Grand Prix in a Cooper running a Maserati V12. Thirty seven years is a long time to sit out.' },
     { type: 'paragraph', text: 'Ferrari took control of Maserati in 1999 and spent the next few years rebuilding the road car range. The racing opening came in 2004, when the FIA loosened the GT Championship rules in a way that suited manufacturers building in small numbers. Maserati had access to the Enzo. It had a parent company with a race department. It went.' },
@@ -881,12 +881,12 @@ export const posts = [
     { type: 'image', src: '/2004-Maserati-MC12-GT1-blog/2004 Maserati MC12 GT1 top.jpg', alt: 'Overhead view of the Maserati MC12 GT1 showing its length, width and two meter rear wing' },
     { type: 'heading', text: 'The 2004 debut and the homologation fight' },
     { type: 'paragraph', text: 'The MC12 GT1 arrived at Imola in September 2004 under AF Corse, with chassis 003 and 006 as the lead cars. The FIA refused to let them score points because the homologation was still disputed. The cars finished second and third anyway.' },
-    { type: 'paragraph', text: 'At the next round, Oschersleben, Bertolini and Mika Salo won outright. It was the car\'s second race.' },
-    { type: 'paragraph', text: 'By the final round at Zhuhai the FIA had agreed to homologate the MC12s and let them score. They finished first and second. Four races into its existence, and with points allowed in only one of them, the MC12 was seventh in the teams\' championship.' },
+    { type: 'paragraph', text: 'At the next round, Oschersleben, Bertolini and Mika Salo won outright. It was the car’s second race.' },
+    { type: 'paragraph', text: 'By the final round at Zhuhai the FIA had agreed to homologate the MC12s and let them score. They finished first and second. Four races into its existence, and with points allowed in only one of them, the MC12 was seventh in the teams’ championship.' },
     { type: 'heading', text: 'How many races did the Maserati MC12 GT1 win' },
-    { type: 'paragraph', text: 'The 2005 season answered the question about whether the debut was a fluke. Maserati took the FIA GT Manufacturers\' Cup with 239 points, nearly double Ferrari\'s 125. Vitaphone Racing and JMB Racing finished first and second in the Team Cup. Vitaphone also won the Spa 24 Hours, with a JMB MC12 second.' },
-    { type: 'paragraph', text: 'The drivers\' title was the one that got away. Four MC12 drivers went into the Bahrain finale within striking distance, and Gabriele Gardel beat all of them in an older Ferrari 550 Maranello. Every Maserati driver finished within four points of first.' },
-    { type: 'paragraph', text: 'They fixed that. Vitaphone won the GT1 Teams\' Championship every year from 2005 through 2009. Michael Bartels and Andrea Bertolini shared the drivers\' title in 2006, 2008 and 2009, with Thomas Biagi taking it in 2007. When the series became the FIA GT1 World Championship in 2010, Vitaphone won five races and took both the drivers\' and teams\' world titles.' },
+    { type: 'paragraph', text: 'The 2005 season answered the question about whether the debut was a fluke. Maserati took the FIA GT Manufacturers’ Cup with 239 points, nearly double Ferrari’s 125. Vitaphone Racing and JMB Racing finished first and second in the Team Cup. Vitaphone also won the Spa 24 Hours, with a JMB MC12 second.' },
+    { type: 'paragraph', text: 'The drivers’ title was the one that got away. Four MC12 drivers went into the Bahrain finale within striking distance, and Gabriele Gardel beat all of them in an older Ferrari 550 Maranello. Every Maserati driver finished within four points of first.' },
+    { type: 'paragraph', text: 'They fixed that. Vitaphone won the GT1 Teams’ Championship every year from 2005 through 2009. Michael Bartels and Andrea Bertolini shared the drivers’ title in 2006, 2008 and 2009, with Thomas Biagi taking it in 2007. When the series became the FIA GT1 World Championship in 2010, Vitaphone won five races and took both the drivers’ and teams’ world titles.' },
     { type: 'paragraph', text: 'Six seasons. Forty wins from 94 starts.' },
     { type: 'heading', text: 'Why the Maserati MC12 never raced at Le Mans' },
     { type: 'paragraph', text: 'This is the part people forget, and it is the reason the MC12 sits slightly outside the canon.' },
@@ -901,20 +901,20 @@ export const posts = [
     { type: 'paragraph', text: 'A car built for long European GT circuits did not translate to Suzuka. That is a fair reading of the MC12 in general.' },
     { type: 'heading', text: 'How many Maserati MC12 GT1s were built' },
     { type: 'paragraph', text: 'Twelve race cars by most counts, with some registries listing thirteen. Add the 50 road cars and the total production of the MC12 in all forms is 62.' },
-    { type: 'paragraph', text: 'There is one more variant worth knowing. In 2006 Maserati built the MC12 Versione Corse, a track only car derived from the GT1 that won the 2005 Manufacturers\' Cup. Free of the air restrictor, its V12 made 755 hp, more than either the road car or the racer. Twelve went to selected customers at around one million euros each, with a prototype and a couple of publicity cars alongside. Like the Ferrari FXX, Maserati stored and maintained them and the owners drove them on organized track days.' },
+    { type: 'paragraph', text: 'There is one more variant worth knowing. In 2006 Maserati built the MC12 Versione Corse, a track only car derived from the GT1 that won the 2005 Manufacturers’ Cup. Free of the air restrictor, its V12 made 755 hp, more than either the road car or the racer. Twelve went to selected customers at around one million euros each, with a prototype and a couple of publicity cars alongside. Like the Ferrari FXX, Maserati stored and maintained them and the owners drove them on organized track days.' },
     { type: 'heading', text: 'What is a Maserati MC12 GT1 worth' },
     { type: 'paragraph', text: 'Public sales are thin, which makes the number soft.' },
-    { type: 'paragraph', text: 'Chassis 003, the factory car that raced at Imola and then ran Maserati\'s entire 2005 ALMS season, was offered at Gooding & Company\'s Pebble Beach auction in 2015 against a $2,000,000 to $2,500,000 estimate. It did not sell. A 2006 MC12 GT1 sold at RM Sotheby\'s in London in October 2019 for £2,050,000.' },
-    { type: 'paragraph', text: 'The road cars have since moved past that. A 2005 MC12 Stradale carried a $4,800,000 to $5,500,000 estimate at Broad Arrow\'s Monterey sale in 2025. The car built as paperwork now trades higher than the car it was built to legalize, which is a fair reflection of how few people can actually run a GT1 racer and how many can enjoy a road car.' },
+    { type: 'paragraph', text: 'Chassis 003, the factory car that raced at Imola and then ran Maserati’s entire 2005 ALMS season, was offered at Gooding & Company’s Pebble Beach auction in 2015 against a $2,000,000 to $2,500,000 estimate. It did not sell. A 2006 MC12 GT1 sold at RM Sotheby’s in London in October 2019 for £2,050,000.' },
+    { type: 'paragraph', text: 'The road cars have since moved past that. A 2005 MC12 Stradale carried a $4,800,000 to $5,500,000 estimate at Broad Arrow’s Monterey sale in 2025. The car built as paperwork now trades higher than the car it was built to legalize, which is a fair reflection of how few people can actually run a GT1 racer and how many can enjoy a road car.' },
     { type: 'heading', text: 'Why the Maserati MC12 GT1 still matters' },
     { type: 'paragraph', text: 'It is the last time Maserati was the car to beat at anything. Not a strong showing, not a competitive entry. The benchmark, for six seasons, in the most contested GT class of its era.' },
-    { type: 'paragraph', text: 'It also sits at the far end of a spectrum from the other homologation heroes. The McLaren F1 GTR came from a road car that was never meant to race. The MC12 GT1 came first, and 50 people got a road car out of the deal because the FIA required it. Both approaches produced something great. Only one of them was aiming at it.' },
+    { type: 'paragraph', text: 'It also sits at the far end of a spectrum from the other homologation heroes. The McLaren F1 GTR came from a road car that was never meant to race. The MC12 GT1 came first, and 50 people got a road car out of the deal because the FIA required it. Both approaches produced something great. Only one of them was aiming at it.' },
   ],
   faq: [
     { q: 'How many Maserati MC12 GT1s were built?', a: 'Twelve race cars by most counts, with some registries listing thirteen. Including the 50 road cars, total MC12 production was 62.' },
-    { q: 'What is the difference between the MC12 and the MC12 GT1?', a: 'The GT1 uses a sequential gearbox instead of the road car\'s Cambiocorsa, runs a 31.2 mm air restrictor that limits it to around 600 hp, and weighs roughly 250 kg less. The chassis, engine architecture and bodywork are shared.' },
+    { q: 'What is the difference between the MC12 and the MC12 GT1?', a: 'The GT1 uses a sequential gearbox instead of the road car’s Cambiocorsa, runs a 31.2 mm air restrictor that limits it to around 600 hp, and weighs roughly 250 kg less. The chassis, engine architecture and bodywork are shared.' },
     { q: 'Why was the Maserati MC12 not allowed to race at Le Mans?', a: 'It was too long and too wide for ACO regulations. Maserati shortened the nose by 201 mm and the car was still 66 mm over on width. IMSA allowed it into the 2005 ALMS only as a guest entry with a weight penalty and no championship points.' },
-    { q: 'How much is a Maserati MC12 GT1 worth?', a: 'A 2006 example sold at RM Sotheby\'s London in 2019 for £2,050,000. Factory chassis 003 failed to sell at Gooding in 2015 against a $2,000,000 to $2,500,000 estimate. Public sales are rare enough that the market is hard to read.' },
+    { q: 'How much is a Maserati MC12 GT1 worth?', a: 'A 2006 example sold at RM Sotheby’s London in 2019 for £2,050,000. Factory chassis 003 failed to sell at Gooding in 2015 against a $2,000,000 to $2,500,000 estimate. Public sales are rare enough that the market is hard to read.' },
   ],
   relatedPosts: ['mclaren-f1-gtr-the-road-car-that-won-le-mans', 'the-ultimate-ferrari-laferrari', 'how-mclaren-created-the-perfect-drivers-car'],
 },
@@ -940,7 +940,7 @@ export const posts = [
     { type: 'paragraph', text: 'Engineer Nicola Materazzi convinced Enzo not to waste them. Take that race car, he argued, and turn it into the hardest road car Ferrari had ever built. Working with Pininfarina on the body, the team went from idea to finished car in about thirteen months.' },
     { type: 'image', src: '/Ferrari-F40-blog/Ferrari F40 front-close.jpg', alt: 'Red Ferrari F40 front close up showing the racing stripe and low nose', credit: 'Ferrari' },
     { type: 'heading', text: 'What engine the Ferrari F40 uses' },
-    { type: 'paragraph', text: 'Behind the driver sits a 2.9 liter twin turbocharged V8, developed from the 288 GTO engine. It makes around 471 horsepower at 7,000 rpm and 426 lb ft of torque. Those numbers do not sound wild today. The way they arrive is the point. Below 3,500 rpm the car feels almost calm. Then both turbos come on boost at once and it turns into something else entirely. It was also Ferrari\'s last turbocharged road car engine until the California T arrived in 2014.' },
+    { type: 'paragraph', text: 'Behind the driver sits a 2.9 liter twin turbocharged V8, developed from the 288 GTO engine. It makes around 471 horsepower at 7,000 rpm and 426 lb ft of torque. Those numbers do not sound wild today. The way they arrive is the point. Below 3,500 rpm the car feels almost calm. Then both turbos come on boost at once and it turns into something else entirely. It was also Ferrari’s last turbocharged road car engine until the California T arrived in 2014.' },
     { type: 'heading', text: 'The first road car to break 200 mph' },
     { type: 'paragraph', text: 'Ferrari claimed a top speed of 201 mph. That made the F40 the first production car to officially pass the 200 mph mark. Zero to 60 mph came in a little over four seconds. The speed came from a hard rule the whole car followed. Add power, then take away everything that slows it down.' },
     { type: 'image', src: '/Ferrari-F40-blog/Ferrari Rear.jpg', alt: 'Rear of a red Ferrari F40 parked beside an old brick building', credit: 'Ferrari' },
@@ -988,7 +988,7 @@ export const posts = [
     { type: 'heading', text: 'A removable carbon roof' },
     { type: 'paragraph', text: 'The roof is a single carbon fiber panel that lifts off by hand. It weighs next to nothing and stows away, so the Zonda goes from closed coupe to open roadster in a couple of minutes. Pagani also reworked the aerodynamics for the open body, adding a pair of NACA ducts to the rear engine cover to feed air where it was needed. The elliptical roll bar is built from carbon fiber and chrome molybdenum alloy, tied straight into the rear of the chassis for safety.' },
     { type: 'heading', text: 'Built like a jewel' },
-    { type: 'paragraph', text: 'The Zonda has always been about more than numbers. Horacio Pagani calls his cars Una Macchina con Anima, a car with a soul, and the Roadster is where that shows. The cabin is hand stitched leather, aluminum machined from solid, and carbon fiber everywhere you look. The gauges overlap in a sculpted alloy pod. The toggle switches were modeled on an old Alfa Romeo. Every car was built to its owner\'s taste, like a tailored suit.' },
+    { type: 'paragraph', text: 'The Zonda has always been about more than numbers. Horacio Pagani calls his cars Una Macchina con Anima, a car with a soul, and the Roadster is where that shows. The cabin is hand stitched leather, aluminum machined from solid, and carbon fiber everywhere you look. The gauges overlap in a sculpted alloy pod. The toggle switches were modeled on an old Alfa Romeo. Every car was built to its owner’s taste, like a tailored suit.' },
     { type: 'heading', text: 'How rare the Zonda S Roadster is' },
     { type: 'paragraph', text: 'Pagani announced a run of 40 Roadsters. The reality is far smaller. The factory has since confirmed that only around a dozen of the 7.3 S Roadsters were actually built, which makes it one of the scarcest Zondas ever made. That rarity shows in the values. Good examples now trade into the millions, and a right hand drive car is rarer still, with only a handful ever converted.' },
     { type: 'image', src: '/Zonda-S-Roadster-blog/Pagani Zonda S Roadster front 3.jpg', alt: 'Pagani Zonda S Roadster front three-quarter view', credit: 'Pagani' },
@@ -1005,7 +1005,7 @@ export const posts = [
   ],
   relatedPosts: ['the-pagani-zonda-c12-how-one-man-built-his-dream', 'pagani-zonda-revolucion-the-wildest-zonda-ever-built', 'pagani-huayra-codalunga-simplicity-as-the-luxury'],
   tags: ['Pagani Zonda S Roadster', 'Pagani', 'Car Stories'],
-  source: 'Source: Pagani, RM Sotheby\'s',
+  source: 'Source: Pagani, RM Sotheby’s',
 },
 {
   slug: 'nissan-r390-gt1-origins-and-the-full-story',
@@ -1023,26 +1023,26 @@ export const posts = [
     { type: 'paragraph', text: 'The Nissan R390 GT1 is a Le Mans race car that had to exist as a road car first. The rules of the time demanded it, so Nissan built one road going example, then went racing. This is where it came from, how it was built, and what happened when it got to Le Mans.' },
     { type: 'heading', text: 'Where it started' },
     { type: 'paragraph', text: 'Nissan had history at Le Mans, but not the result it wanted. Through the late 1980s and early 1990s its Group C cars won championships in Japan and took three straight IMSA GTP titles in the United States. Le Mans was the gap. The best Nissan managed was fifth overall in 1990. At the end of 1992 the company stopped international sports car racing.' },
-    { type: 'paragraph', text: 'It came back in 1995 with the Skyline GT-R LM in the GT1 class. The Skyline was based on a real road car, which was the whole idea of GT racing at the time. It finished tenth overall, respectable, but well behind the McLaren F1 GTR and the Ferrari F40 that led the class.' },
+    { type: 'paragraph', text: 'It came back in 1995 with the Skyline GT-R LM in the GT1 class. The Skyline was based on a real road car, which was the whole idea of GT racing at the time. It finished tenth overall, respectable, but well behind the McLaren F1 GTR and the Ferrari F40 that led the class.' },
     { type: 'heading', text: 'The loophole that changed everything' },
     { type: 'paragraph', text: 'Then Porsche rewrote the rules without breaking them. In 1996 it built the 911 GT1, a car designed as a racer first with a single road version made afterward to satisfy homologation. Mercedes did the same with the CLK GTR. These were not road cars adapted for the track. They were prototypes with a number plate.' },
-    { type: 'paragraph', text: 'That left the Skyline obsolete. If Nissan wanted to win Le Mans, it needed a purpose built car and one road version to make it legal. That car became the R390 GT1. The name followed the R380, Nissan\'s racer from the 1960s.' },
+    { type: 'paragraph', text: 'That left the Skyline obsolete. If Nissan wanted to win Le Mans, it needed a purpose built car and one road version to make it legal. That car became the R390 GT1. The name followed the R380, Nissan’s racer from the 1960s.' },
     { type: 'heading', text: 'Why Nissan called in TWR' },
     { type: 'paragraph', text: 'Nissan did not build the R390 on its own. Nismo partnered with Tom Walkinshaw Racing in England, a team that had already won Le Mans with Jaguar in 1988 and 1990, and whose Porsche WSC-95 won again in 1996 and 1997.' },
-    { type: 'paragraph', text: 'TWR\'s Tony Southgate handled the mechanical and aerodynamic design, with Yutaka Hagiwara from Nismo. Ian Callum led the styling, years before his Jaguar career. To save time, TWR based the carbon fiber tub on the Jaguar XJR-15, which traced back to the Le Mans winning XJR-9. The cockpit, roofline, and greenhouse came from the same tooling. The front, rear, and suspension were new to meet GT1 rules. The headlights were taken from the Nissan 300ZX.' },
+    { type: 'paragraph', text: 'TWR’s Tony Southgate handled the mechanical and aerodynamic design, with Yutaka Hagiwara from Nismo. Ian Callum led the styling, years before his Jaguar career. To save time, TWR based the carbon fiber tub on the Jaguar XJR-15, which traced back to the Le Mans winning XJR-9. The cockpit, roofline, and greenhouse came from the same tooling. The front, rear, and suspension were new to meet GT1 rules. The headlights were taken from the Nissan 300ZX.' },
     { type: 'image', src: '/Nissan-R390-blog/Nissan R390 GT1 front-sky.jpg', alt: 'Nissan R390 GT1 in white race livery, front view', credit: 'Nissan' },
     { type: 'heading', text: 'What engine the R390 uses' },
-    { type: 'paragraph', text: 'The engine choice came first. The Skyline\'s iron block straight six was heavy and sat too high, so Nissan went back to its Group C parts shelf and pulled the VRH35 V8 from the R89C. It was a 3.5 liter twin turbocharged V8 with an aluminum block, lighter and lower, and able to work as a stressed part of the chassis.' },
+    { type: 'paragraph', text: 'The engine choice came first. The Skyline’s iron block straight six was heavy and sat too high, so Nissan went back to its Group C parts shelf and pulled the VRH35 V8 from the R89C. It was a 3.5 liter twin turbocharged V8 with an aluminum block, lighter and lower, and able to work as a stressed part of the chassis.' },
     { type: 'paragraph', text: 'Reworked and renamed VRH35L, it made around 641 horsepower in race trim with the mandatory air restrictors fitted. For the road car it was detuned to about 550 horsepower. Power went through an Xtrac six speed sequential gearbox to the rear wheels.' },
     { type: 'image', src: '/Nissan-R390-blog/Nissan R390 GT1 engine.jpg', alt: 'The twin turbocharged VRH35L V8 engine in the Nissan R390 GT1', credit: 'Nissan' },
     { type: 'heading', text: 'The one road car' },
     { type: 'paragraph', text: 'Only one true road going R390 was built, and it was never meant for sale. Nissan quoted a price of about a million dollars but there were no real buyers. The car existed to tick the homologation box.' },
-    { type: 'paragraph', text: 'It was finished in red in 1997, registered in the UK as P835 GUD, and shown at that year\'s Le Mans. In 1998 it was rebuilt with the long tail, new front end, side vents, and a ducktail spoiler, then repainted blue. That blue car is the one that survives, kept in Nissan\'s Heritage Collection at Zama in Japan.' },
+    { type: 'paragraph', text: 'It was finished in red in 1997, registered in the UK as P835 GUD, and shown at that year’s Le Mans. In 1998 it was rebuilt with the long tail, new front end, side vents, and a ducktail spoiler, then repainted blue. That blue car is the one that survives, kept in Nissan’s Heritage Collection at Zama in Japan.' },
     { type: 'paragraph', text: 'The road car has a few quirks worth knowing. The taillights are from a Fiat Coupe. The speedometer reads only to 170 mph, on a car Nissan claimed could reach 220. Nobody has ever verified that top speed in a proper test. It was built to pass a rule, not to be sold in a showroom.' },
     { type: 'heading', text: '1997: fast, then unlucky' },
     { type: 'paragraph', text: 'Three R390s went to Le Mans in 1997 in black and red. In May, Martin Brundle set the fastest time of the pre qualifying weekend. The pace was there.' },
     { type: 'paragraph', text: 'Then the scrutineers found a problem. The race car did not have the sealed luggage space the GT1 rules required, around 125 liters of it. TWR had to rebuild the rear of the car at short notice to make room, which meant rerouting the exhaust. With no time left for another endurance test, the fix caused its own fault. The new exhaust routing melted the solder holding the gearbox oil coolers together, and the gearboxes suffered for it.' },
-    { type: 'paragraph', text: 'Two of the three cars retired. The third survived to finish twelfth overall and fifth in class, but only after two complete gearbox changes. For a team with TWR\'s record, it was a letdown.' },
+    { type: 'paragraph', text: 'Two of the three cars retired. The third survived to finish twelfth overall and fifth in class, but only after two complete gearbox changes. For a team with TWR’s record, it was a letdown.' },
     { type: 'heading', text: '1998: the result Nissan wanted' },
     { type: 'paragraph', text: 'Nissan came back in 1998 with four cars and the lessons learned. Wind tunnel work after the 1997 race showed that a longer tail improved high speed stability and top speed, and, more importantly, fed more air to the gearbox. That cooling fix was the real gain.' },
     { type: 'paragraph', text: 'The R390s were slower than the Mercedes, Toyota, and BMW entries in qualifying. The race was different. The faster cars hit trouble and dropped out. All four Nissans kept running and all four finished in the top ten, taking third, fifth, sixth, and tenth overall, beaten only by two Porsche 911 GT1s. The third place Calsonic car, driven by Hoshino, Suzuki, and Kageyama, gave Nissan its first overall podium at Le Mans.' },
@@ -1050,7 +1050,7 @@ export const posts = [
     { type: 'heading', text: 'The end of the program' },
     { type: 'paragraph', text: 'The win Nissan chased never came, and the chance went away. For 1999 the rules changed. The GT1 class was dropped in favor of a prototype class with no road car requirement. Nissan could have turned the R390 into a prototype, but the costs kept climbing and manufacturers kept leaving. Instead it built the open top R391 for 1999, had mixed results, and stopped Le Mans racing at the end of that year. Eight R390 GT1 race chassis were built across the two years, plus the single road car.' },
     { type: 'heading', text: 'The engine outlived the car' },
-    { type: 'paragraph', text: 'One piece of the R390 carried on. When the GT1 era ended, McLaren acquired the rights to that twin turbo V8. The engine family that began in Nissan\'s Group C cars and raced in the R390 became the basis for McLaren\'s modern turbo V8, used in cars from the MP4-12C to the P1. A Nissan Le Mans engine ended up at the center of a British supercar range.' },
+    { type: 'paragraph', text: 'One piece of the R390 carried on. When the GT1 era ended, McLaren acquired the rights to that twin turbo V8. The engine family that began in Nissan’s Group C cars and raced in the R390 became the basis for McLaren’s modern turbo V8, used in cars from the MP4-12C to the P1. A Nissan Le Mans engine ended up at the center of a British supercar range.' },
     { type: 'heading', text: 'Comas and the road registered race car' },
     { type: 'paragraph', text: 'The road car is a one-off, but there is a second R390 you can see on the street. Erik Comas drove the R390 at Le Mans in 1997 and 1998 and had been promised a road car as part of his deal. When Nissan built only the one museum car, that promise fell away.' },
     { type: 'paragraph', text: 'Comas did not let it go. He bought his old race car, chassis 780009, the last R390 built and a fifth place finisher in 1998. Over two years it was restored and converted for the road, keeping about 95 percent of its original Le Mans parts. A glass windshield, door panels, a cooling system, a usable clutch, and basic trim were added to make it legal. Comas now drives a genuine Le Mans car on public roads.' },

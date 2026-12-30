@@ -29,6 +29,7 @@ export default function CardBasic({
   showHeading = true,
   showParagraph = true,
   showDoubleCta = true,
+  headingClassName = '',
   className = '',
 }) {
   const classes = ['card-basic', `card-basic--${layout}`, className]
@@ -50,7 +51,7 @@ export default function CardBasic({
         <p className="eyebrow">{eyebrow}</p>
       )}
       {showHeading && heading && (
-        <h3 >{heading}</h3>
+        <h3 className={['card-basic__heading', headingClassName].filter(Boolean).join(' ')}>{heading}</h3>
       )}
       {showParagraph && paragraph && (
         <p className="card-basic__paragraph">{paragraph}</p>

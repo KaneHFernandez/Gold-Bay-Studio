@@ -122,7 +122,7 @@ export default function AboutPage() {
                  imageRatio: '1:1',
                  heading: 'ALIGNMENT',
                  paragraph:
-                   ' A clear understanding of your business, your goals, and what the brand needs to achieve. This shapes everything that follows, so every move forward is deliberate and informed.',
+                   'A clear understanding of your business, your goals, and what the brand needs to achieve. This shapes everything that follows, so every move forward is deliberate and informed.',
                  cta: { label: 'Learn more', href: '/process#alignment' },
                  showButton: true,
                },
@@ -132,7 +132,7 @@ export default function AboutPage() {
                  imageRatio: '1:1',
                  heading: 'DISCOVERY',
                  paragraph:
-                   "An in-depth audit of how the business started, what's working, where it's headed, and the competitors around it. Every insight feeds the strategy, so nothing gets built on assumptions.",
+                   "An in-depth audit of how the business started, what’s working, where it’s headed, and the competitors around it. Every insight feeds the strategy, so nothing gets built on assumptions.",
                  cta: { label: 'Learn more', href: '/process#discovery' },
                  showButton: true,
                },

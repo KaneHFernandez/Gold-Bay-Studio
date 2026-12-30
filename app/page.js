@@ -41,7 +41,7 @@ export default function Home() {
           textAlign: 'center',
           margin: 0,
         }}>
-          A brand development studio built for the premium automotive world. We build brands people follow, respect, and trust the moment they encounter them. Years inside this industry mean we already know what works, what doesn't, and how to get there.
+          A brand development studio built for the premium automotive world. We build brands people follow, respect, and trust the moment they encounter them. Years inside this industry mean we already know what works, what doesn’t, and how to get there.
         </p>
       </div>
 
@@ -62,7 +62,7 @@ export default function Home() {
         leftImageSrc="/1974 Porsche 911 Carrera RSR 3.0.png"
         leftImageAlt="Supercar on track"
         rightImageSrc='/1996 McLaren F1 GTR (Chassis 12R) - Gulf Racing Livery.png'
-        rightImageAlt="1996 McLaren F1 GTR (Chassis 12R) - Gulf Racing Livery"
+        rightImageAlt="1996 McLaren F1 GTR (Chassis 12R) — Gulf Racing Livery"
         imageRatio="1:1"
         heading="WHERE AUTOMOTIVE OBSESSION MEETS BRAND STRATEGY"
         // paragraph="We're not a generic web agency. Every client we work with operates in the
@@ -81,7 +81,7 @@ export default function Home() {
             imageRatio: '1:1',
             heading: 'ALIGNMENT',
             paragraph:
-              ' A clear understanding of your business, your goals, and what the brand needs to achieve. This shapes everything that follows, so every move forward is deliberate and informed.',
+              'A clear understanding of your business, your goals, and what the brand needs to achieve. This shapes everything that follows, so every move forward is deliberate and informed.',
             cta: { label: 'Learn more', href: '/process#alignment' },
             showButton: true,
           },
@@ -91,7 +91,7 @@ export default function Home() {
             imageRatio: '1:1',
             heading: 'DISCOVERY',
             paragraph:
-              "An in-depth audit of how the business started, what's working, where it's headed, and the competitors around it. Every insight feeds the strategy, so nothing gets built on assumptions.",
+              "An in-depth audit of how the business started, what’s working, where it’s headed, and the competitors around it. Every insight feeds the strategy, so nothing gets built on assumptions.",
             cta: { label: 'Learn more', href: '/process#discovery' },
             showButton: true,
           },

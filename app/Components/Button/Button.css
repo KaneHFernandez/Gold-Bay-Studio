@@ -103,6 +103,8 @@
   background-color: transparent;
   border-color:     transparent;
   text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.25em;
   color:            var(--btn-text-secondary, #000000);
   padding:          0;
   gap:              var(--btn-gap);

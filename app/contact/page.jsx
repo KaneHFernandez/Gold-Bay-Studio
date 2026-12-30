@@ -8,7 +8,7 @@ export const metadata = {
   openGraph: {
     title: 'Contact — Gold Bay',
     description:
-      'Ready to build a brand the premium automotive world respects? Let\'s talk.',
+      'Ready to build a brand the premium automotive world respects? Let’s talk.',
     url: 'https://goldbay.studio/contact',
   },
 }
@@ -17,8 +17,8 @@ export default function ContactPage() {
   return (
     <main className="contact-page">
       <ContactSection
-        heading="LETS WORK TOGETHER"
-        paragraph="Let's talk about where your brand is now and where it needs to go."
+        heading="LET’S WORK TOGETHER"
+        paragraph="Let’s talk about where your brand is now and where it needs to go."
         eyebrow="Get in touch"
         subheading="kane@goldbay.studio"
         imageSrc={"/1954–1955 Ferrari 750 Monza Spider.jpg"}

@@ -78,9 +78,10 @@ html.gallery-leaving .footer {
 }
 
 .footer__link {
-  font-family: 'Aeonik VF', sans-serif;
-  font-size: var(--type-p-size, 16px);
-  font-weight: var(--type-p-weight, 400);
+  font-family: var(--font-body);
+  font-size: var(--type-nav-size);
+  line-height: var(--type-nav-lh);
+  font-weight: 400;
   color: var(--text-paragraph);
   text-decoration: none;
   transition: color 0.2s ease;
@@ -95,6 +96,8 @@ html.gallery-leaving .footer {
   /* font-family: 'Aeonik VF', sans-serif;
   font-size: var(--type-p-size, 16px);
   font-weight: var(--type-p-weight, 400); */
+  font-size: var(--type-nav-size);
+  line-height: var(--type-nav-lh);
   color: var(--text-paragraph);
   text-decoration: none;
   flex-shrink: 0;
@@ -104,6 +107,8 @@ html.gallery-leaving .footer {
 .footer__email:hover {
   color: var(--text-heading);
   text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
 }
 
 /* ------ Responsive ------ */

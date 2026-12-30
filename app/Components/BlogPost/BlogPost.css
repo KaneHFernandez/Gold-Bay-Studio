@@ -1,63 +1,43 @@
 /* ============================================
    BlogPost Component
    Full blog post renderer — hero, cover, content blocks.
-   Dark mode via global.css tokens.
+   Text styles come from globals.css (h1, h2, p, .eyebrow,
+   .text-lead, .text-small). This file only sets layout and spacing.
    ============================================ */
 
+/* Column width = one comfortable line of body text (measure + padding),
+   so text, images and quotes share the same edges. */
 .blog-post {
   width: 100%;
-  max-width: 800px;
+  max-width: calc(var(--type-measure) + 48px);
   margin: 0 auto;
-  padding: 64px 24px;
+  padding: 64px 24px 96px;
   box-sizing: border-box;
 }
 
-/* ------ Header ------ */
+/* ------ Header — left-aligned, like the text below it ------ */
 .blog-post__header {
   display: flex;
   flex-direction: column;
+  align-items: flex-start;
   gap: 12px;
-  margin-bottom: 40px;
-  text-align: center;
+  margin-bottom: 48px;
+  text-align: left;
 }
 
-/* .blog-post__eyebrow {
-  font-family: 'Aeonik VF', sans-serif;
-  font-weight: 700;
-  font-size: 12px;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: var(--text-success, #449198);
-  margin: 0;
-} */
-
-/* .blog-post__date {
-  font-family: 'Aeonik VF', sans-serif;
-  font-weight: 400;
-  font-size: 14px;
+.blog-post__date {
   color: var(--text-paragraph);
   margin: 0;
-} */
+}
 
-/* .blog-post__title {
-  font-family: 'Heading Pro Wide Trial', sans-serif;
-  font-weight: 700;
-  font-size: 40px;
-  line-height: 1.1;
-  color: var(--text-heading);
-  margin: 0;
-} */
+/* A little extra room under the title, before the lead */
+.blog-post__title {
+  margin: 4px 0 4px;
+}
 
-/* .blog-post__excerpt {
-  font-family: 'Aeonik VF', sans-serif;
-  font-weight: 400;
-  font-size: 18px;
-  line-height: 1.6;
-  color: var(--text-paragraph);
+.blog-post__excerpt {
   margin: 0;
-  max-width: 640px;
-  align-self: center;
-} */
+}
 
 /* ------ Cover image ------ */
 .blog-post__cover {
@@ -65,80 +45,70 @@
   margin-bottom: 48px;
 }
 
-/* ------ Body content ------ */
+/* ------ Body content ------
+   Paragraph gap = one text size. Headings get far more space above
+   than below, so each one reads as part of the text under it. */
 .blog-post__body {
   display: flex;
   flex-direction: column;
-  gap: 28px;
 }
 
-/* Heading blocks */
-/* .blog-post__block-heading {
-  font-family: 'Heading Pro Wide Trial', sans-serif;
-  font-weight: 700;
-  font-size: 26px;
-  line-height: 1.2;
-  color: var(--text-heading);
-  margin: 16px 0 0;
-} */
+.blog-post__body > * + * {
+  margin-top: 1em;
+}
 
-/* Paragraph blocks */
-/* .blog-post__block-paragraph {
-  font-family: 'Aeonik VF', sans-serif;
-  font-weight: 400;
-  font-size: 17px;
-  line-height: 1.75;
-  color: var(--text-paragraph);
-  margin: 0;
-} */
+.blog-post__body > .blog-post__block-heading {
+  margin-top: 56px;
+}
+
+.blog-post__body > .blog-post__block-heading + * {
+  margin-top: 16px;
+}
+
+.blog-post__body > .blog-post__block-image,
+.blog-post__body > .blog-post__block-image + *,
+.blog-post__body > .blog-post__block-quote,
+.blog-post__body > .blog-post__block-quote + * {
+  margin-top: 40px;
+}
 
 /* Image blocks */
 .blog-post__block-image {
   width: 100%;
-  margin: 8px 0;
+  margin: 0;
 }
 
-/* .blog-post__block-caption {
-  font-family: 'Aeonik VF', sans-serif;
-  font-size: 13px;
-  color: var(--text-paragraph);
-  text-align: center;
+.blog-post__block-caption {
   margin-top: 8px;
-} */
+  color: var(--text-paragraph);
+  text-align: left;
+  max-width: var(--type-measure);
+}
 
-/* Quote blocks */
-/* .blog-post__block-quote {
-  border-left: 3px solid var(--text-success, #449198);
-  margin: 8px 0;
-  padding: 12px 24px;
-  background-color: var(--surface-default);
-} */
-
-/* .blog-post__block-quote p {
-  font-family: 'Heading Pro Wide Trial', sans-serif;
-  font-weight: 700;
-  font-size: 20px;
-  line-height: 1.4;
-  color: var(--text-heading);
+/* Quote blocks — space and size set them apart, no box or italic */
+.blog-post__block-quote {
   margin: 0;
-  font-style: italic;
-} */
+  padding: 0;
+  font-family: var(--font-body);
+  font-size: 22px;
+  line-height: 1.35;
+  font-weight: 400;
+  color: var(--text-heading);
+  max-width: var(--type-measure);
+  text-wrap: pretty;
+}
 
 /* ------ Responsive ------ */
 @media (max-width: 768px) {
   .blog-post {
-    padding: 48px 20px;
+    padding: 48px 20px 64px;
   }
 
-  .blog-post__title {
-    font-size: 28px;
+  .blog-post__body > .blog-post__block-heading {
+    margin-top: 44px;
   }
 
-  .blog-post__block-heading {
-    font-size: 22px;
-  }
-
-  .blog-post__block-paragraph {
-    font-size: 16px;
+  .blog-post__block-quote {
+    font-size: 20px;
   }
 }

@@ -1,26 +1,31 @@
 /* Work detail text block.
    Typography comes from the global h1 / p styles in globals.css so it matches
    the rest of the site. Layout mirrors the Process page hero. */
+/* Multi-paragraph copy, so it's left-aligned inside a centered column.
+   Paragraph gap = one text size; the title gets a little more below it. */
 .work-detail__text {
   width: 100%;
   padding: 96px;
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 20px;
-  text-align: center;
+  gap: 1em;
+  font-size: var(--type-p-size);
+  text-align: left;
   background-color: var(--surface-default);
 }
 
 .work-detail__title {
-  margin: 0;
-  max-width: 720px;
+  margin: 0 0 8px;
+  width: 100%;
+  max-width: var(--type-measure);
   color: var(--text-heading, #000);
 }
 
 .work-detail__body {
   margin: 0;
-  max-width: 720px;
+  width: 100%;
+  max-width: var(--type-measure);
   color: var(--text-paragraph, #555);
 }
 

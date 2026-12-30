@@ -54,7 +54,8 @@
 
 .header__link {
   font-family: var(--font-body);
-  font-size: var(--type-p-size, 16px);
+  font-size: var(--type-nav-size);
+  line-height: var(--type-nav-lh);
   font-weight: 400;
   color: var(--text-paragraph);
   text-decoration: none;
@@ -64,11 +65,14 @@
 .header__link:hover {
   color: var(--text-heading);
   text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
 }
 
 .header__link--active {
   color: var(--text-heading);
   text-decoration: underline;
+  text-decoration-thickness: 1px;
   text-underline-offset: 4px;
 }
 
@@ -206,7 +210,7 @@
   font-weight: var(--type-h3-weight);
   line-height: var(--type-h3-lh);
   letter-spacing: var(--type-h3-ls);
-  color: #ffffff;
+  color: var(--text-on-image);
   text-transform: uppercase;
   text-decoration: none;
   transition: opacity 0.2s ease;

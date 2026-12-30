@@ -16,7 +16,7 @@
 .process-hero__inner {
   max-width: 720px;
   width: 100%;
-  text-align: center;
+  text-align: left;   /* three-line intro: too long to center */
   display: flex;
   flex-direction: column;
   gap: 20px;

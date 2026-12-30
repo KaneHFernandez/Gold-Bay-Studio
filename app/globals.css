@@ -19,8 +19,17 @@
 
 body {
   background-color: var(--surface-default);
-  color: var(--text-heading);
+  color: var(--text-paragraph);
   font-family: var(--font-body);
+  font-size: var(--type-p-size);
+  line-height: var(--type-p-lh);
+  font-kerning: normal;                       /* kerning stays on */
+  font-variant-ligatures: common-ligatures;   /* fi, fl drawn joined */
+  font-variant-numeric: lining-nums proportional-nums; /* copy is full of caps + numbers (F40, V12, LP 610-4) */
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  -webkit-text-size-adjust: 100%;
 }
 
 
@@ -188,36 +197,51 @@ body {
   --font-ui:      'Aeonik VF', sans-serif;
 
 
-  /* Heading 2 — 48px / 700 / 56px lh */
-  --type-h1-size:    48px;
+  /* Three heading levels, small steps between them.
+     Line height 1.1–1.2 for display sizes; caps get 0.05–0.06em of air. */
+
+  /* Page title */
+  --type-h1-size:    clamp(32px, 2.4vw + 18px, 48px);
   --type-h1-weight:  700;
-  --type-h1-lh:      56px;
-  --type-h1-ls:      0px;
+  --type-h1-lh:      1.12;
+  --type-h1-ls:      0.05em;
 
-  /* Heading 3 — 32px / 700 / 36px lh */
-  --type-h2-size:    32px;
+  /* Section title */
+  --type-h2-size:    clamp(26px, 1.2vw + 18px, 32px);
   --type-h2-weight:  700;
-  --type-h2-lh:      36px;
-  --type-h2-ls:      0px;
+  --type-h2-lh:      1.15;
+  --type-h2-ls:      0.05em;
 
-  /* Heading 4 — 28px / 700 / 32px lh */
-  --type-h3-size:    24px;
+  /* Card / step title */
+  --type-h3-size:    clamp(20px, 0.6vw + 16px, 24px);
   --type-h3-weight:  700;
-  --type-h3-lh:      28px;
-  --type-h3-ls:      0px;
+  --type-h3-lh:      1.2;
+  --type-h3-ls:      0.06em;
 
-  /* Paragraph — 16px / 400 / 24px lh */
-  --type-p-size:     16px;
+  /* Body copy — 18px / 1.4, 45–90 characters a line */
+  --type-p-size:     18px;
   --type-p-weight:   400;
-  --type-p-lh:       24px;
-  --type-p-ls:       0px;
+  --type-p-lh:       1.4;
+  --type-p-ls:       0em;
+  --type-measure:    42.5rem;  /* ≈ 75 characters at 18px — fixed so headings and text share one width */
 
+  /* Lead — intro paragraph under a page title */
+  --type-lead-size:  20px;
+  --type-lead-lh:    1.4;
 
-  /* Eyebrow — 12px / 700 / 12px lh */
+  /* Small — dates, captions, meta */
+  --type-small-size: 14px;
+  --type-small-lh:   1.35;
+
+  /* Nav and footer links */
+  --type-nav-size:   16px;
+  --type-nav-lh:     1.2;
+
+  /* Eyebrow — tiny caps need the most air */
   --type-eyebrow-size:   12px;
   --type-eyebrow-weight: 700;
-  --type-eyebrow-lh:     12px;
-  --type-eyebrow-ls:     0px;
+  --type-eyebrow-lh:     1.2;
+  --type-eyebrow-ls:     0.1em;
 }
 
 
@@ -252,8 +276,9 @@ body {
   --surface-information: #74B6FF;  /* Bluescale/400 */
 
   /* Typography */
-  --text-heading:     #000000;  /* Colour/Night */
-  --text-paragraph:   #333333;  /* Grayscale/400 */
+  --text-on-image:    #F7F7F5;  /* off-white for text over photos */
+  --text-heading:     #111111;  /* near-black — softened from pure #000 */
+  --text-paragraph:   #474747;  /* dark gray — replaces #333 at 80% opacity */
   --text-success:     #449198;  /* Greenscale/400 */
   --text-warning:     #FFA574;  /* Orangescale/400 */
   --text-error:       #D75E51;  /* Redscale/400 */
@@ -306,8 +331,8 @@ body {
   --surface-information: #74B6FF;  /* Bluescale/400 — same */
 
   /* Typography */
-  --text-heading:     #FFFFFF;  /* Colour/Day */
-  --text-paragraph:   #E5E5E5;  /* Grayscale/50 */
+  --text-heading:     #F2F2EF;  /* off-white — softened from pure #FFF */
+  --text-paragraph:   #C2C2C2;  /* soft gray — replaces #E5E5E5 at 80% opacity */
   --text-success:     #449198;  /* same */
   --text-warning:     #FFA574;  /* same */
   --text-error:       #D75E51;  /* same */
@@ -339,66 +364,93 @@ body {
   --icon-bg-information:   #74B6FF;
 }
 
-/* h1 {
-  font-family: var(--font-heading);
-  font-size:   var(--type-h1-size);
-  font-weight: var(--type-h1-weight);
-  line-height: var(--type-h1-lh);
-  letter-spacing: var(--type-h1-ls);
-  color: var(--text-heading);
-  text-transform: uppercase;
-} */
-
-h1 {
-  font-family: var(--font-heading);
-  font-size:   var(--type-h1-size);
-  font-weight: var(--type-h1-weight);
-  line-height: var(--type-h1-lh);
-  letter-spacing: var(--type-h1-ls);
-  color: var(--text-heading);
-  text-transform: uppercase;
-}
-
-h2 {
-  font-family: var(--font-heading);
-  font-size:   var(--type-h2-size);
-  font-weight: var(--type-h2-weight);
-  line-height: var(--type-h2-lh);
-  letter-spacing: var(--type-h2-ls);
-  color: var(--text-heading);
-  text-transform: uppercase;
-}
-
-h3 {
-  font-family: var(--font-heading);
-  font-size:   var(--type-h3-size);
-  font-weight: var(--type-h3-weight);
-  line-height: var(--type-h3-lh);
-  letter-spacing: var(--type-h3-ls);
-  color: var(--text-heading);
-  text-transform: uppercase;
-}
 html {
   scroll-behavior: smooth;
 }
 
-p {
-  font-family: var(--font-body);
-  font-size:   var(--type-p-size);
-  font-weight: var(--type-p-weight);
-  line-height: var(--type-p-lh);
-  color: var(--text-paragraph);
-  opacity: 0.8;
+/* ─────────────────────────────────────────
+   TEXT STYLES — each defined once, named by job
+   ───────────────────────────────────────── */
+
+/* Shared by every heading level */
+h1, h2, h3 {
+  font-family: var(--font-heading);
+  color: var(--text-heading);
+  text-transform: uppercase;          /* every heading is set in caps */
+  font-variant-numeric: lining-nums;  /* lining figures sit with caps */
+  text-wrap: balance;                 /* even line lengths, no stray word */
+  hyphens: none;                      /* never hyphenate a heading */
+  overflow-wrap: normal;
+  break-after: avoid;                 /* keep a heading with its text */
 }
 
+/* Page title */
+h1 {
+  font-size:      var(--type-h1-size);
+  font-weight:    var(--type-h1-weight);
+  line-height:    var(--type-h1-lh);
+  letter-spacing: var(--type-h1-ls);
+}
+
+/* Section title */
+h2 {
+  font-size:      var(--type-h2-size);
+  font-weight:    var(--type-h2-weight);
+  line-height:    var(--type-h2-lh);
+  letter-spacing: var(--type-h2-ls);
+}
+
+/* Card / step title */
+h3 {
+  font-size:      var(--type-h3-size);
+  font-weight:    var(--type-h3-weight);
+  line-height:    var(--type-h3-lh);
+  letter-spacing: var(--type-h3-ls);
+}
+
+/* Body copy */
+p {
+  font-family:    var(--font-body);
+  font-size:      var(--type-p-size);
+  font-weight:    var(--type-p-weight);
+  line-height:    var(--type-p-lh);
+  letter-spacing: var(--type-p-ls);
+  color:          var(--text-paragraph);
+  max-width:      var(--type-measure);
+  text-wrap:      pretty;             /* avoid one word alone on the last line */
+  hyphens:        manual;             /* ragged right, so no auto-hyphens */
+}
+
+/* Lead — intro paragraph under a page title */
+.text-lead {
+  font-size:   var(--type-lead-size);
+  line-height: var(--type-lead-lh);
+}
+
+/* Small — dates, captions, meta */
+.text-small {
+  font-size:   var(--type-small-size);
+  line-height: var(--type-small-lh);
+}
+
+/* Eyebrow — small caps label above a heading */
 .eyebrow {
-  font-family: var(--font-body);
-  font-size:   var(--type-eyebrow-size);
-  font-weight: var(--type-eyebrow-weight);
-  line-height: var(--type-eyebrow-lh);
+  font-family:    var(--font-body);
+  font-size:      var(--type-eyebrow-size);
+  font-weight:    var(--type-eyebrow-weight);
+  line-height:    var(--type-eyebrow-lh);
   letter-spacing: var(--type-eyebrow-ls);
-  color: var(--text-heading);
+  color:          var(--text-heading);
   text-transform: uppercase;
+  font-variant-numeric: lining-nums tabular-nums; /* dates line up */
+}
+
+/* Phones: same rules, one step smaller body */
+@media (max-width: 480px) {
+  :root {
+    --type-p-size:    17px;
+    --type-lead-size: 18px;
+  }
 }
 
 .sr-only {
